@@ -2,11 +2,11 @@
 
 # Hi, I'm Abdul Muqtadir Mohammed 👋
 
-**Software Engineer • AI Systems • Backend Engineering**
+**Software Engineer • Systems & C/C++ • On-device AI Inference**
 
 M.S. Software Engineering @ San José State University
 
-I build applied AI and backend systems, from forecasting services to APIs.
+I work on portable C, SIMD kernels, and LLM inference engines, alongside applied AI and backend systems.
 
 </div>
 
@@ -14,15 +14,39 @@ I build applied AI and backend systems, from forecasting services to APIs.
 
 ## About Me
 
-I am an M.S. Software Engineering student at San José State University, based in San Jose, CA, with expected graduation in December 2026. I am looking for Software Engineer and AI Engineer roles.
+I am an M.S. Software Engineering student at San José State University, based in San Jose, CA, with expected graduation in December 2026. I am looking for Software Engineer roles in systems, embedded, C/C++, AI infrastructure, and inference.
 
-I am currently working on an agentic retail intelligence system for demand forecasting, market-basket analysis, and inventory decisions.
+I like working close to the hardware: portable C, SIMD compute kernels, model loading and benchmarking, and the build and test systems around them. I also build applied AI and backend systems end to end.
+
+---
+
+## Open-source & Systems Work
+
+### [eLLM / eosllm](https://github.com/Muxtadir/eLLM)
+
+**Portable on-device LLM inference engine (C99)**
+
+I contribute to eLLM, a portable on-device LLM inference engine written in portable C99 that runs without a heavy runtime.
+
+- Compute kernels with a **scalar fallback plus AVX2 (x86) and NEON (ARM)** paths, selected per platform
+- Loads **GGUF** model files
+- Serves inference over an **HTTP / Server-Sent-Events (SSE)** endpoint for streaming output
+
+My focus: portable C, SIMD kernels, model loading, and benchmarking.
+
+`C99` · `AVX2` · `NEON` · `GGUF` · `HTTP/SSE`
+
+### [eos](https://github.com/Muxtadir/eos) · [eCAD](https://github.com/Muxtadir/eCAD-Hardware-Products)
+
+I have also contributed to **eos** (an embedded operating system) and **eCAD-Hardware-Products** (hardware CAD), working on low-level systems and hardware-facing code.
+
+`C` · `Embedded` · `Systems programming`
 
 ---
 
 ## Featured Projects
 
-### [Agentic Retail Intelligence](https://github.com/Muxtadir/cmpe-295a-masters-project)
+### [Agentic Retail Intelligence](https://github.com/Muxtadir/Agentic-retail-operations-system)
 
 **Master's Project • San José State University**
 
@@ -68,11 +92,20 @@ DepSecScan is a Python CLI that scans dependencies for known vulnerabilities. It
 
 ### Languages
 
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+
+### Systems & Performance
+
+![Embedded](https://img.shields.io/badge/Embedded_Systems-4B5563?style=flat-square)
+![SIMD](https://img.shields.io/badge/SIMD_(AVX2%2FNEON)-6E40C9?style=flat-square)
+![LLM Inference](https://img.shields.io/badge/LLM_Inference-EE4C2C?style=flat-square)
+![Benchmarking](https://img.shields.io/badge/Benchmarking-0E7490?style=flat-square)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 
 ### AI / ML
 
@@ -80,15 +113,6 @@ DepSecScan is a Python CLI that scans dependencies for known vulnerabilities. It
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Prophet](https://img.shields.io/badge/Prophet-4267B2?style=flat-square)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-404040?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ### Backend
 
